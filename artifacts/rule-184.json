@@ -1,0 +1,19 @@
+{
+  "checkpoint": "artifacts/glyph_gpt.pt",
+  "checkpoint_step": 3000,
+  "parameters": 661632,
+  "results": [
+    {
+      "summary": {
+        "rule": 184,
+        "width": 24,
+        "samples": 20,
+        "rows": 6,
+        "cell_accuracy": 1.0,
+        "row_exact_rate": 1.0,
+        "rollout_exact_rate": 1.0
+      },
+      "examples": []
+    }
+  ]
+}

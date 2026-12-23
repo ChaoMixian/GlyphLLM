@@ -1,0 +1,48 @@
+{
+  "model": {
+    "name": "GlyphGPT",
+    "parameters": 661632,
+    "d_model": 128,
+    "layers": 4,
+    "heads": 4,
+    "d_ff": 384,
+    "max_seq_len": 512,
+    "checkpoint": "artifacts/glyph_gpt.pt",
+    "checkpoint_step": 3000,
+    "checkpoint_bytes": 2666407,
+    "validation_loss": 0.00010829091957020864
+  },
+  "training": {
+    "steps": 3000,
+    "batch_size": 64,
+    "rules": [0, 30, 90, 110, 150, 184, 204, 255],
+    "min_width": 12,
+    "max_width": 28,
+    "max_horizon": 6,
+    "elapsed_seconds": 245.3
+  },
+  "rule110_in_distribution": [
+    {"width": 16, "samples": 30, "rows": 6, "cell_accuracy": 1.0, "row_exact_rate": 1.0, "rollout_exact_rate": 1.0},
+    {"width": 24, "samples": 30, "rows": 6, "cell_accuracy": 1.0, "row_exact_rate": 1.0, "rollout_exact_rate": 1.0},
+    {"width": 28, "samples": 30, "rows": 6, "cell_accuracy": 1.0, "row_exact_rate": 1.0, "rollout_exact_rate": 1.0}
+  ],
+  "rule110_out_of_distribution": {
+    "width": 32,
+    "samples": 30,
+    "rows": 6,
+    "cell_accuracy": 0.3390625,
+    "row_exact_rate": 0.0,
+    "rollout_exact_rate": 0.0
+  },
+  "all_rules_width_24": {
+    "rules": [0, 30, 90, 110, 150, 184, 204, 255],
+    "samples_per_rule": 20,
+    "rows": 6,
+    "cell_accuracy": 1.0,
+    "row_exact_rate": 1.0,
+    "rollout_exact_rate": 1.0,
+    "total_rollouts": 160,
+    "total_rows": 960,
+    "total_cells": 23040
+  }
+}
