@@ -6,6 +6,42 @@
 
 > 重要结论：高亮字体的 OpenType 规则本身是有限状态/有限上下文的换形系统，**默认并不图灵完备**。本项目的 GPT 也不是单次前向就图灵完备；自回归历史充当可增长的外部存储，而当前原型仍有上下文长度、行长和步数外推边界。详见 [原理拆解](docs/principle.md)。
 
+## GlyphLLM：纯静态预测字体 Demo
+
+[web](web) 中附带了可直接部署到 Vercel 的 GlyphLLM demo。它把 177 个词、176 个起始状态和 243 个无歧义 bigram 转移编译进 Geist Mono 的 GSUB/COLR/CPAL 表：
+
+- 输入 `the weather > _`，字体内部会把 `_` 替换成 `<code>feels</code>`；
+- 预测词、状态箭头和不同句子路径使用 COLR/CPAL 颜色；
+- 关闭 Auto 时只显示下一个词，按 Tab 插入一个词；
+- 打开 Auto 后，控制器每 620 ms 插入一个词，直到完整句号；
+- 预测与着色逻辑在字体中，JavaScript 只负责 Tab、定时器、开关和把 token 插入页面。
+
+本地测试：
+
+```bash
+python3 -m http.server 8000 --directory web
+```
+
+打开 <http://127.0.0.1:8000>。Vercel 可直接读取仓库根目录的 `vercel.json`，静态输出目录为 `web`。
+
+重新编译字体和同源模型：
+
+```bash
+python3 -m pip install -e '.[font]'
+python3 scripts/build_predictive_font.py
+```
+
+产物：
+
+- `web/GlyphLLM.woff2` / `web/GlyphLLM.ttf`
+- `web/language-model.json`
+- `model/language-model.json`（人工维护的语言模型源）
+- `scripts/build_predictive_font.py`（OpenType 编译器）
+
+更完整的字体结构、输入语法与交互边界见 [GlyphLLM 技术说明](docs/glyphllm.md)。
+
+字体使用 Geist Mono 的 OFL 授权，许可证位于 [fonts/OFL.txt](fonts/OFL.txt)。
+
 ## 快速运行
 
 环境：Python 3.10+、PyTorch 2.2+、NumPy。仓库已附训练好的 checkpoint，可直接生成：

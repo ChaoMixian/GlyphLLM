@@ -1,0 +1,119 @@
+{
+  "stories": [
+    {
+      "id": "weather",
+      "keywords": ["weather", "sun", "rain", "snow", "wind", "sky", "cloud", "cold", "bright"],
+      "palette": 1,
+      "tokens": ["the", "weather", "feels", "bright", "today", "and", "the", "open", "sky", "will", "stay", "clear", "through", "the", "afternoon", "."]
+    },
+    {
+      "id": "rain",
+      "keywords": ["rain", "storm", "wet", "city", "street", "night"],
+      "palette": 2,
+      "tokens": ["a", "soft", "rain", "begins", "over", "a", "quiet", "city", "while", "people", "move", "quietly", "beneath", "the", "glowing", "signs", "."]
+    },
+    {
+      "id": "design",
+      "keywords": ["design", "idea", "detail", "product"],
+      "palette": 1,
+      "tokens": ["a", "simple", "idea", "can", "become", "a", "useful", "design", "when", "every", "detail", "earns", "its", "place", "."]
+    },
+    {
+      "id": "code",
+      "keywords": ["code", "question", "experiment", "software"],
+      "palette": 3,
+      "tokens": ["good", "code", "starts", "with", "a", "clear", "question", "and", "improves", "through", "small", "careful", "experiments", "."]
+    },
+    {
+      "id": "music",
+      "keywords": ["music", "song", "chorus", "sound"],
+      "palette": 1,
+      "tokens": ["the", "music", "moves", "slowly", "at", "first", "before", "the", "room", "opens", "into", "a", "bright", "wide", "chorus", "."]
+    },
+    {
+      "id": "night",
+      "keywords": ["night", "window", "quiet", "story"],
+      "palette": 2,
+      "tokens": ["at", "night", "the", "streets", "become", "quiet", "and", "every", "window", "holds", "one", "unfinished", "story", "."]
+    },
+    {
+      "id": "learning",
+      "keywords": ["learning", "curiosity", "answer", "begin"],
+      "palette": 3,
+      "tokens": ["learning", "begins", "with", "one", "question", "then", "grows", "when", "curiosity", "makes", "room", "for", "a", "better", "answer", "."]
+    },
+    {
+      "id": "future",
+      "keywords": ["future", "direction", "choice", "patient"],
+      "palette": 4,
+      "tokens": ["the", "future", "is", "not", "a", "finished", "place", "but", "a", "direction", "we", "build", "with", "patient", "daily", "choices", "."]
+    },
+    {
+      "id": "work",
+      "keywords": ["work", "revision", "thinking", "round"],
+      "palette": 4,
+      "tokens": ["the", "best", "work", "feels", "simple", "after", "many", "quiet", "rounds", "of", "thinking", "and", "revision", "."]
+    },
+    {
+      "id": "people",
+      "keywords": ["people", "team", "voice", "thoughtful"],
+      "palette": 3,
+      "tokens": ["a", "thoughtful", "team", "asks", "better", "questions", "and", "makes", "space", "for", "every", "voice", "to", "matter", "."]
+    },
+    {
+      "id": "machine",
+      "keywords": ["machine", "intelligent", "memory", "attention"],
+      "palette": 3,
+      "tokens": ["a", "small", "machine", "can", "seem", "intelligent", "when", "memory", "attention", "and", "rhythm", "work", "together", "."]
+    },
+    {
+      "id": "language",
+      "keywords": ["language", "word", "signal", "meaning"],
+      "palette": 1,
+      "tokens": ["language", "turns", "local", "signals", "into", "meaning", "as", "each", "word", "changes", "what", "comes", "next", "."]
+    },
+    {
+      "id": "city",
+      "keywords": ["city", "train", "tower", "street"],
+      "palette": 4,
+      "tokens": ["city", "lights", "wake", "slowly", "as", "trains", "carry", "light", "between", "towers", "windows", "and", "crowded", "streets", "."]
+    },
+    {
+      "id": "ocean",
+      "keywords": ["ocean", "wave", "shore", "water"],
+      "palette": 2,
+      "tokens": ["the", "ocean", "remembers", "every", "wave", "and", "returns", "its", "stories", "to", "the", "patient", "shore", "."]
+    },
+    {
+      "id": "mind",
+      "keywords": ["mind", "pattern", "whole", "curious"],
+      "palette": 3,
+      "tokens": ["a", "curious", "mind", "notices", "patterns", "then", "asks", "how", "they", "connect", "toward", "a", "larger", "whole", "."]
+    },
+    {
+      "id": "spring",
+      "keywords": ["spring", "leaf", "branch", "fresh"],
+      "palette": 3,
+      "tokens": ["spring", "arrives", "quietly", "as", "fresh", "leaves", "return", "color", "back", "to", "waiting", "branches", "."]
+    },
+    {
+      "id": "coffee",
+      "keywords": ["coffee", "morning", "notebook"],
+      "palette": 4,
+      "tokens": ["warm", "coffee", "steadies", "the", "morning", "while", "a", "notebook", "fills", "with", "unfinished", "ideas", "."]
+    },
+    {
+      "id": "architecture",
+      "keywords": ["architecture", "space", "movement", "natural"],
+      "palette": 4,
+      "tokens": ["good", "architecture", "makes", "movement", "feel", "natural", "and", "gives", "quiet", "moments", "enough", "space", "."]
+    },
+    {
+      "id": "travel",
+      "keywords": ["travel", "journey", "direction", "courage"],
+      "palette": 1,
+      "tokens": ["every", "journey", "begins", "from", "a", "name", "one", "direction", "plus", "the", "courage", "to", "leave", "familiar", "ground", "."]
+    }
+  ],
+  "fallback": ["is", "a", "word", "from", "outside", "the", "compiled", "vocabulary", "and", "still", "needs", "a", "human", "sentence", "."]
+}
